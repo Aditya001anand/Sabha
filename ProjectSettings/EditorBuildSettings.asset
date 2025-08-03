@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 94d8ecaed65c0324b98639b352b5d0db
+  - enabled: 1
+    path: Assets/Scenes/Home.unity
+    guid: 7c561910e078b034d8b2994691f690c9
+  - enabled: 1
+    path: Assets/Scenes/SideScroller.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/TopDown.unity
+    guid: 8b36df9ee83281943bc8541259ddf947
+  - enabled: 1
+    path: Assets/Scenes/Assembly1.unity
+    guid: dfc3d8291d9dd884295509b001d6f7e1
+  - enabled: 1
+    path: Assets/Scenes/Assembly2.unity
+    guid: 384499ce0be54e9459e36e48e96ac85c
+  - enabled: 1
+    path: Assets/Scenes/BackHome2.unity
+    guid: 0d9b6ecb5b93de045ad1ad38f2f46b2f
+  - enabled: 1
+    path: Assets/Scenes/Arcade_End.unity
+    guid: 7682f6cdf333cc94890bddddb0c19217
+  - enabled: 1
+    path: Assets/Scenes/Arcade.unity
+    guid: cfcf0f677e70c6f4795951894801cd78
+  - enabled: 1
+    path: Assets/Scenes/BackHome4.unity
+    guid: 9c2564a903837234aa4477f95dfd7ab5
+  - enabled: 1
+    path: Assets/Scenes/BackHome5.unity
+    guid: 88553f77798b1b44d86e21bf235090e7
+  - enabled: 1
+    path: Assets/Scenes/BackHome3.unity
+    guid: 4e1dfeee16eef8f459a604952112c86b
+  - enabled: 1
+    path: Assets/Scenes/CleanHome.unity
+    guid: 1dd3b3a1e872d9845bfea049f35fbdb3
+  - enabled: 1
+    path: Assets/Scenes/CleanSideScroller.unity
+    guid: 66f11ce0e0863c44abe122ca59dcbcc8
+  - enabled: 1
+    path: Assets/Scenes/CleanTopDown.unity
+    guid: 6eeb22b42a3d53a449bf1b8427bfc28e
+  - enabled: 1
+    path: Assets/Scenes/DirtyHome.unity
+    guid: 015cd72b4b7359944b8fdf0da3f066b1
+  - enabled: 1
+    path: Assets/Scenes/FinalHome.unity
+    guid: ddc0d058caa1c2c4ea6b3c92a44c5dff
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: 4000dcf5077b0a6488d511d6dcf36c2d
+  - enabled: 1
+    path: Assets/Scenes/EndScreen.unity
+    guid: 40e9f9ac8cac32e45a1d703b0b8c0652
+  m_configObjects: {}
